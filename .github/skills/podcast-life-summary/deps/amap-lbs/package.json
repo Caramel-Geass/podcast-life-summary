@@ -1,0 +1,10 @@
+{
+  "name": "amap-webservice",
+  "version": "1.0.0",
+  "description": "高德 Web 服务 API 封装（POI 搜索），作为 podcast-life-summary 的内嵌依赖。",
+  "main": "index.js",
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.13.6"
+  }
+}
